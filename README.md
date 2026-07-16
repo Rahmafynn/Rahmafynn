@@ -5,12 +5,15 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=460&height=44&lines=Data%20Science%20%26%20ML%20Enthusiast" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=460&height=44&lines=Statistician%20%26%20ML%20Enthusiast" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
 
-A Data Science and Machine Learning practitioner with a statistics background  who understands both the mathematical foundations and the practical implementation of ML pipelines.
+Passionate about predictive modeling, bridging the gap between raw data, statistical inference, and Machine learning reproducible code pipelines.
+
+🌱 &nbsp;I'm currently learning **Robust Machine learning pipleines**  
+⚡ &nbsp;Fun fact: **I love reading, Football and Coffee ;)**
 
 ### 🛠️ Tech Stack
 
@@ -28,8 +31,6 @@ A Data Science and Machine Learning practitioner with a statistics background  w
 
 <p align="left">
   <a href="https://linkedin.com/in/Rahmatu Alhassan Fynn" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/Rahmafynn" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://instagram.com/Rahmafynn" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:rahmaalhassanfynn@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -44,12 +45,6 @@ A Data Science and Machine Learning practitioner with a statistics background  w
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rahmafynn&bg_color=00000000&color=8957e5&line=8957e5&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
-</p>
-
-### 💭 Dev Quote
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
 </p>
 
 ---
