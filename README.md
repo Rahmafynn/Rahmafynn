@@ -5,15 +5,15 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=460&height=44&lines=Statistician%20%26%20ML%20Enthusiast" alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=a371f7&center=true&vCenter=true&width=580&height=44&lines=Statistics%20%26%20Data%20Science%20Enthusiast" alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
 
-Passionate about predictive modeling, bridging the gap between raw data, statistical inference, and Machine learning reproducible code pipelines.
+Statistics and Data Science enthusiast dedicated to connecting real world data into actionable insights. I love exploring complex datasets, building predictive models, and bridging the gap between numbers and real-world solutions. More than just numbers, I see patterns hidden in noise.
 
-🌱 &nbsp;I'm currently learning **Robust Machine learning pipleines**  
-⚡ &nbsp;Fun fact: **I love reading, Football and Coffee ;)**
+🌱 &nbsp;I'm currently learning **Robust Machine learning pipelines**  
+⚡ &nbsp;Fun fact: **I love reading, watching football and Coffee ;)**
 
 ### 🛠️ Tech Stack
 
