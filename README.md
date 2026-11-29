@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-Statistics and Data Science enthusiast dedicated to connecting real world data into actionable insights. I love exploring complex datasets, building predictive models, and bridging the gap between numbers and real-world solutions. More than just numbers, I see patterns hidden in noise.
+I am a statistician with an MPhil in Statistics from the University of Ghana, working on biostatistics and the computational foundations of statistical inference. My projects include multi-state and Cox regression modeling of child wasting in urban slum settings (R), ARIMA forecasting of carbon emissions from a gold mine in Ghana (published in 2026), and panel-data analyses of governance and tax revenue (Python). I am currently also learning robust machine learning pipelines.
 
 🌱 &nbsp;I'm currently learning **Robust Machine learning pipelines**  
 ⚡ &nbsp;Fun fact: **I love reading, watching football and Coffee ;)**
